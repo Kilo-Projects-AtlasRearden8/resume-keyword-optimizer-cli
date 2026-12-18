@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-keyword-optimizer"
+version = "0.1.0"
+description = "Local-first Python CLI that optimizes resumes for job descriptions using OpenAI-compatible endpoints (default Ollama)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+keywords = ["resume", "ats", "keywords", "ollama", "llm", "cli"]
+
+[project.scripts]
+resume-optimizer = "resume_optimizer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["resume_optimizer*"]
